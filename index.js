@@ -12,6 +12,9 @@ app.use(express.urlencoded({ extended: true }));
 app.get('/', (req, res) => {
     res.send('Welcome to Express.js Server!');
 });
+app.get('/', (req, res) => {
+    res.send('Welcome to Express.js Server!');
+});
 
 // Test API route
 app.get('/api', (req, res) => {
